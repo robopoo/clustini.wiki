@@ -7,10 +7,11 @@ O projeto Clustini apresenta-se como necessidade atual no mundo da tecnologia de
 ## Especificação dos Requisitos
 A especificação dos requisitos do projeto Clustini são feitas utilizando histórias de usuário seguindo a metodologia ágil _Scrum_. Para visualização dos requisitos, acesse o link abaixo:
 
+https://tree.taiga.io/project/robopoo-clustini/backlog
 
 
-1. Apresentação da necessidade do projeto: descrever os motivos, necessidades e benefícios do projeto. O grupo pode usar o Value-proposition para a demonstração
-2. Especificação dos Requisitos: utilizando histórias de usuários.
+
+
 3. Diagramas para exemplificar o domínio: pode ser utilizado a linguagem UML.
 4. Rastreabilidade de requisitos: as mudanças dos requisitos devem ser rastreáveis. Dica: Use uma matriz de rastreabilidade.sso hardware.
 
