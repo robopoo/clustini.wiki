@@ -11,9 +11,11 @@ https://tree.taiga.io/project/robopoo-clustini/backlog
 
 ## Diagrama do Projeto
 
+![Cluster Diagram](https://www.google.com.br/search?q=arquitetura+cluster+raspberry+pi&espv=2&biw=1301&bih=678&source=lnms&tbm=isch&sa=X&ved=0ahUKEwj6qK__yb3PAhXBGJAKHVOeBGUQ_AUIBigB#tbm=isch&q=cluster+diagram+raspberry+pi&imgrc=Kc6zIQtN98FnYM%3A)
 
 
-3. Diagramas para exemplificar o domínio: pode ser utilizado a linguagem UML.
-4. Rastreabilidade de requisitos: as mudanças dos requisitos devem ser rastreáveis. Dica: Use uma matriz de rastreabilidade.sso hardware.
+##Rastreabilidade de requisitos
+A rastreabilidade de requisitos é feito pelo sistema Taiga, vide link abaixo:
 
+https://tree.taiga.io/project/robopoo-clustini/backlog
 
