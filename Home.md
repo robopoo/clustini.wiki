@@ -15,7 +15,7 @@ https://tree.taiga.io/project/robopoo-clustini/backlog
 
 
 ##Rastreabilidade de requisitos
-A rastreabilidade de requisitos é feito pelo sistema Taiga, vide link abaixo:
+A rastreabilidade de requisitos, criada a partir dos requisitos cadastrados no sistema Taiga, encontra-se no link abaixo:
 
-https://tree.taiga.io/project/robopoo-clustini/backlog
+https://docs.google.com/spreadsheets/d/1wgTyXozq27PG5TJX0lukMJN55sTZEJBIw7hCTNUFQK4/edit#gid=5569007
 
