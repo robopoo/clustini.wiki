@@ -1,7 +1,7 @@
 ### PRD - Projeto Detalhado
 ## Diagrama da Solução
 
-![](https://github.com/robopoo/clustini/blob/master/Rasp_cluster_detail.png)
+![](https://github.com/robopoo/clustini/blob/master/Rasp_cluster_component.png)
 
 ## Personas
 1. Engenheiro de Infraestrutura - responsável por montar e configurar a infraestrutura do cluster.
