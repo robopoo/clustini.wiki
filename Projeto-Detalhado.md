@@ -4,9 +4,9 @@
 ![](https://github.com/robopoo/clustini/blob/master/Rasp_cluster_component.png)
 
 ## Personas
-1. Engenheiro de Infraestrutura - responsável por montar e configurar a infraestrutura do cluster.
-2. Engenheiro de Software - responsável por criar scripts e o sistema web.
-3. Cliente - responsável por requisitar funcionalidades do cluster.
+1. Mychel - Engenheiro de Infraestrutura - responsável por montar e configurar a infraestrutura do cluster. Formado pelo ITA em Engenharia de Computação, tem pensamento analítico porém prático.
+2. Platini - Engenheiro de Software - responsável por criar scripts e o sistema web. Formado em Ciência da Computação na USP, tem raciocínio lógico avançado com foco em na resolução de problemas.
+3. Antonacio - Cliente - responsável por requisitar funcionalidades do cluster. Tem perfil arrojado, implicando em gerar pressão na equipe para entregas maiores e mais rápidas constantemente.
 
 ## Definição da Arquitetura de Software 
 A arquitetura do cluster é baseada em MASTER-SLAVE, enquanto no sistema web é utilizado o padrão MVC - Model View Control.
