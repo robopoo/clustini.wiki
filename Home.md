@@ -11,7 +11,7 @@ https://tree.taiga.io/project/robopoo-clustini/backlog
 
 ## Diagrama do Projeto
 
-![Cluster Diagram](https://goo.gl/images/t2qa4f)
+![Cluster Diagram](https://github.com/robopoo/clustini/blob/master/Rasp_cluster.png)
 
 
 ##Rastreabilidade de requisitos
