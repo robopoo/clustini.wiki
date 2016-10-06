@@ -15,7 +15,8 @@ A arquitetura do cluster é baseada em MASTER-SLAVE, enquanto no sistema web é 
 Para montagem do cluster foi utilizada placas Raspberry PI 3 Model B. Para o sistema web é utilizada a plataforma JAVAEE 7, JSF 2.1, RichFaces 3.x, Banco de dados Oracle 11g, Servidor de Aplicação WildFly 10.
 
 ## Telas do Sistema
-A tela do sistema consiste em um campo de upload para o arquivo que será procesado pelo cluster.
+A tela do sistema é composta em um campo de upload para o arquivo que será procesado pelo cluster.
+![](https://github.com/robopoo/clustini/blob/master/Screen_upload.png)
 
 ## Descrição dos Padrões de Projeto Utilizados
 Pela simplicidade do sistema web, não se justificou a utlização de padrões de projeto.
